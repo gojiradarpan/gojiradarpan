@@ -19,8 +19,9 @@
 
 - **[my-website](https://github.com/gojiradarpan/my-website)**: my personal portfolio website (HTML, CSS, JavaScript, GitHub Pages)
 - **[IIT26S_Programming](https://github.com/gojiradarpan/IIT26S_Programming)**: weekly Python exercises from my LAB programming course
-- **[calculator](https://github.com/gojiradarpan/calculator)**: a calculator built with HTML
+- **[SPEED-OF-LIGHT-](https://github.com/gojiradarpan/SPEED-OF-LIGHT-)**: an interactive light-clock simulation showing time dilation ([try it](https://gojiradarpan.github.io/SPEED-OF-LIGHT-/light_clock_time_dilation))
 
 ## 📫 Contact
 
-[Portfolio](https://gojiradarpan.github.io/my-website/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/darpanbhandari/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://gojiradarpan.github.io/my-website/)
