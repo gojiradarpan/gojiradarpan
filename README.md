@@ -19,7 +19,8 @@
 
 - **[my-website](https://github.com/gojiradarpan/my-website)**: my personal portfolio website (HTML, CSS, JavaScript, GitHub Pages)
 - **[IIT26S_Programming](https://github.com/gojiradarpan/IIT26S_Programming)**: weekly Python exercises from my LAB programming course
-- **[SPEED-OF-LIGHT-](https://github.com/gojiradarpan/SPEED-OF-LIGHT-)**: an interactive light-clock simulation showing time dilation ([try it](https://gojiradarpan.github.io/SPEED-OF-LIGHT-/light_clock_time_dilation))
+- **[light-clock](https://github.com/gojiradarpan/light-clock)**: an interactive light-clock simulation showing time dilation ([try it](https://gojiradarpan.github.io/light-clock/))
+- **[hedge-calculator](https://github.com/gojiradarpan/hedge-calculator)**: works out hedge stakes to lock in profit or limit losses across 2-4 outcomes (HTML, CSS, JavaScript) ([try it](https://gojiradarpan.github.io/hedge-calculator/))
 
 ## 📫 Contact
 
