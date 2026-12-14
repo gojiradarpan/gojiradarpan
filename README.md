@@ -22,6 +22,7 @@
 - **[light-clock](https://github.com/gojiradarpan/light-clock)**: an interactive light-clock simulation showing time dilation ([try it](https://gojiradarpan.github.io/light-clock/))
 - **[hedge-calculator](https://github.com/gojiradarpan/hedge-calculator)**: works out hedge stakes to lock in profit or limit losses across 2-4 outcomes (HTML, CSS, JavaScript) ([try it](https://gojiradarpan.github.io/hedge-calculator/))
 - **[free-bet-to-cash](https://github.com/gojiradarpan/free-bet-to-cash)**: works out how much real cash you can lock in from a free bet by hedging it (HTML, CSS, JavaScript) ([try it](https://gojiradarpan.github.io/free-bet-to-cash/))
+- **[currency-converter](https://github.com/gojiradarpan/currency-converter)**: converts USD, EUR and NPR with live Nepal Rastra Bank rates and a margin percentage (HTML, CSS, JavaScript) ([try it](https://gojiradarpan.github.io/currency-converter/))
 
 ## 📫 Contact
 
